@@ -1,0 +1,28 @@
+[package]
+name = "mis-archivos"
+version = "2.0.0"
+edition = "2021"
+description = "Mis Archivos: gestor de almacenamiento ligero para Windows"
+
+[dependencies]
+eframe = { version = "0.38", default-features = false, features = ["glow"] }
+blake3 = { version = "1", default-features = false, features = ["std"] }
+windows = { version = "0.61", features = [
+  "Win32_Foundation",
+  "Win32_System_Com",
+  "Win32_UI_Shell",
+  "Win32_UI_Shell_Common",
+  "Win32_Graphics_Gdi",
+  "Win32_Storage_FileSystem",
+  "Win32_UI_WindowsAndMessaging",
+  "Win32_System_SystemServices",
+  "Win32_System_Time",
+  "Win32_Security",
+] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
