@@ -1,0 +1,13 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HyperGestor Icon">
+  <rect width="128" height="128" rx="28" fill="#1B1B1D"/>
+  <rect x="1" y="1" width="126" height="126" rx="27" stroke="#2C2C30" stroke-width="2"/>
+  <circle cx="64" cy="64" r="36" stroke="#0F0F10" stroke-width="14"/>
+  <circle cx="64" cy="64" r="36" stroke="#E6B85C" stroke-width="14" stroke-linecap="butt"
+    stroke-dasharray="130 226.2" stroke-dashoffset="0" transform="rotate(-90 64 64)"/>
+  <circle cx="64" cy="64" r="36" stroke="#F4F4F5" stroke-width="14" stroke-linecap="butt"
+    stroke-dasharray="44 226.2" stroke-dashoffset="-138" transform="rotate(-90 64 64)"/>
+  <circle cx="64" cy="64" r="36" stroke="#3A3A40" stroke-width="14" stroke-linecap="butt"
+    stroke-dasharray="28 226.2" stroke-dashoffset="-190" transform="rotate(-90 64 64)"/>
+  <circle cx="64" cy="64" r="14" fill="#0F0F10" stroke="#2C2C30" stroke-width="2"/>
+  <circle cx="64" cy="64" r="5" fill="#E6B85C"/>
+</svg>

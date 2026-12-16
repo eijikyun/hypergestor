@@ -1,3 +1,5 @@
+![HyperGestor Banner](assets/banner.svg)
+
 # HyperGestor · Mis Archivos (Rust)
 
 Reescritura en Rust del gestor de almacenamiento `..\GestorArchivos` (Python + PyQt6).
